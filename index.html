@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Arrosto | Restaurant</title>
+    
+    <link rel="stylesheet" href="script.js">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+
+        <div class="logo">
+            THE <span>ARROSTO</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+
+            <a href="https://www.foodpanda.com.bd/"
+               target="_blank"
+               class="order-btn">
+               Order Now
+            </a>
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HERO ================= -->
+    <header id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                RESTAURANT • PANCHLAISH, CHATTOGRAM
+            </p>
+
+            <h1>
+                Taste the<br>
+                Experience.
+            </h1>
+
+            <p class="hero-description">
+                Delicious food, a comfortable dining atmosphere
+                and memorable moments at The Arrosto.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#menu" class="btn gold-btn">
+                    Explore Menu
+                </a>
+
+                <a href="https://www.foodpanda.com.bd/"
+                   target="_blank"
+                   class="btn outline-btn">
+                   Order on Foodpanda
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="about-section">
+
+        <div class="about-text">
+
+            <p class="section-small">
+                WELCOME
+            </p>
+
+            <h2>
+                The Arrosto
+            </h2>
+
+            <p>
+                Enjoy a delicious dining experience with family
+                and friends. The Arrosto offers tasty food,
+                a comfortable atmosphere and a memorable
+                restaurant experience.
+            </p>
+
+        </div>
+
+
+        <div class="highlight-box">
+
+            <h3>
+                Restaurant Highlights
+            </h3>
+
+            <p>🍽️ All You Can Eat</p>
+            <p>🎉 Happy-hour Food</p>
+            <p>🏠 Private Dining Room</p>
+            <p>⭐ 4.2/5 • 1,556+ Reviews</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FEATURES ================= -->
+    <section class="features-section">
+
+        <div class="section-heading">
+
+            <p>OUR SPECIALS</p>
+
+            <h2>
+                What We Offer
+            </h2>
+
+        </div>
+
+
+        <div class="features">
+
+            <div class="feature-card">
+                <div class="feature-icon">🍽️</div>
+                <h3>Delicious Food</h3>
+                <p>Made for a memorable meal.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔥</div>
+                <h3>All You Can Eat</h3>
+                <p>Enjoy more of your favourites.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🥂</div>
+                <h3>Happy Hour</h3>
+                <p>Enjoy special food offers.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🏠</div>
+                <h3>Private Dining</h3>
+                <p>Perfect for special moments.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MENU ================= -->
+    <section id="menu" class="menu-section">
+
+        <div class="section-heading">
+
+            <p>EXPLORE</p>
+
+            <h2>
+                Popular Menu
+            </h2>
+
+        </div>
+
+
+        <!-- Category Buttons -->
+        <div class="menu-tabs">
+
+            <button
+                class="tab active"
+                onclick="filterMenu('all', this)">
+                All
+            </button>
+
+            <button
+                class="tab"
+                onclick="filterMenu('appetizer', this)">
+                Appetizer
+            </button>
+
+            <button
+                class="tab"
+                onclick="filterMenu('burger', this)">
+                Burger
+            </button>
+
+            <button
+                class="tab"
+                onclick="filterMenu('pasta', this)">
+                Pasta
+            </button>
+
+            <button
+                class="tab"
+                onclick="filterMenu('pizza', this)">
+                Pizza
+            </button>
+
+            <button
+                class="tab"
+                onclick="filterMenu('setmeal', this)">
+                Set Meal
+            </button>
+
+        </div>
+
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+
+            <button onclick="slideMenu(-1)">
+                ←
+            </button>
+
+            <button onclick="slideMenu(1)">
+                →
+            </button>
+
+        </div>
+
+
+        <!-- Menu Slider -->
+        <div class="menu-slider" id="menuSlider">
+
+
+            <div class="menu-card" data-category="appetizer">
+
+                <div class="food-image">
+                    🍗
+                </div>
+
+                <div class="menu-info">
+
+                    <h3>
+                        Chicken Appetizer
+                    </h3>
+
+                    <p>
+                        Delicious starter for your meal.
+                    </p>
+
+                    <span>
+                        ৳ 250
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-card" data-category="burger">
+
+                <div class="food-image">
+                    🍔
+                </div>
+
+                <div class="menu-info">
+
+                    <h3>
+                        Arrosto Burger
+                    </h3>
+
+                    <p>
+                        Juicy burger with special sauce.
+                    </p>
+
+                    <span>
+                        ৳ 350
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-card" data-category="pasta">
+
+                <div class="food-image">
+                    🍝
+                </div>
+
+                <div class="menu-info">
+
+                    <h3>
+                        Creamy Pasta
+                    </h3>
+
+                    <p>
+                        Creamy and delicious house pasta.
+                    </p>
+
+                    <span>
+                        ৳ 390
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-card" data-category="pizza">
+
+                <div class="food-image">
+                    🍕
+                </div>
+
+                <div class="menu-info">
+
+                    <h3>
+                        Special Pizza
+                    </h3>
+
+                    <p>
+                        Freshly prepared with delicious toppings.
+                    </p>
+
+                    <span>
+                        ৳ 550
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-card" data-category="setmeal">
+
+                <div class="food-image">
+                    🍱
+                </div>
+
+                <div class="menu-info">
+
+                    <h3>
+                        Special Set Meal
+                    </h3>
+
+                    <p>
+                        A complete meal for a satisfying experience.
+                    </p>
+
+                    <span>
+                        ৳ 600
+                    </span>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GALLERY ================= -->
+    <section id="gallery" class="gallery-section">
+
+        <div class="section-heading">
+
+            <p>VISIT US</p>
+
+            <h2>
+                Restaurant Gallery
+            </h2>
+
+        </div>
+
+
+        <div class="gallery-slider">
+
+            <div class="gallery-item">
+                <div>📸</div>
+                <h3>Restaurant Interior</h3>
+            </div>
+
+            <div class="gallery-item">
+                <div>🍽️</div>
+                <h3>Food & Dining</h3>
+            </div>
+
+            <div class="gallery-item">
+                <div>✨</div>
+                <h3>Beautiful Ambience</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact-section">
+
+        <div>
+
+            <p class="section-small">
+                GET IN TOUCH
+            </p>
+
+            <h2>
+                Visit The Arrosto
+            </h2>
+
+            <div class="contact-info">
+
+                <p>
+                    📍 1st Floor, Besides the King of Chittagong,
+                    15 O.R. Nizam Road, Panchlaish Minar Building,
+                    Chattogram 4203
+                </p>
+
+                <p>
+                    📞 01847-166370
+                </p>
+
+                <p>
+                    🕐 Open until 1:00 AM
+                </p>
+
+                <p>
+                    ⭐ 4.2/5 • 1,556+ Reviews
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="order-box">
+
+            <h3>
+                Ready to Order?
+            </h3>
+
+            <p>
+                Order online through Foodpanda.
+            </p>
+
+            <a href="https://www.foodpanda.com.bd/"
+               target="_blank"
+               class="btn gold-btn">
+               Order Now
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+
+        <h3>
+            THE <span>ARROSTO</span>
+        </h3>
+
+        <p>
+            Panchlaish, Chattogram • 01847-166370
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 The Arrosto. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
